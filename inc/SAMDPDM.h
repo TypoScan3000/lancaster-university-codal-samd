@@ -57,16 +57,16 @@ class SAMD21PDM : public CodalComponent, public DmaComponent, public DataSource
 
 private:
     bool            enabled;                                // Determines if this component is actively receiving data.
-    int             invalid;                                // Detemrines if this component has received sufficient data to provide valid output.
+    int             invalid;                                // Determines if this component has received sufficient data to provide valid output.
     ManagedBuffer   buffer;                                 // A reference counted stream buffer used to hold PCM sample data.
     uint32_t        outputBufferSize;                       // The size of our output buffer.
     uint32_t        sampleRate;                             // The PCM output target sample rate (in bps).
     int16_t         *out;                                   // Write pointer into the output PCM buffer;
 
-    uint8_t         rawPDM1[SAMD21_PDM_BUFFER_SIZE];        // A statically alloctaed buffer into which PDM data is transferred via DMA.
-    uint8_t         rawPDM2[SAMD21_PDM_BUFFER_SIZE];        // A statically alloctaed buffer into which PDM data is transferred via DMA.
+    uint8_t         rawPDM1[SAMD21_PDM_BUFFER_SIZE];        // A statically allocated buffer into which PDM data is transferred via DMA.
+    uint8_t         rawPDM2[SAMD21_PDM_BUFFER_SIZE];        // A statically allocated buffer into which PDM data is transferred via DMA.
     uint8_t*        pdmDataBuffer;                          // pointer to the PDM buffer that's ready for processing
-    uint8_t*        pdmReceiveBuffer;                       // pointer ot the PDM buffer that's ready for receving data from the PDM hardware.
+    uint8_t*        pdmReceiveBuffer;                       // pointer to the PDM buffer that's ready for receiving data from the PDM hardware.
 
     uint32_t        clockRate;                              // The bit rate at which PDM data is received (in bps).                            // The number of pdmSampled used so far in the generation of a PCM sample.
 
@@ -82,7 +82,7 @@ public:
       * Constructor for an instance of a PDM input (typically microphone),
       *
       * @param sd The pin the PDM data input is connected to.
-      * @param sck The pin the PDM clock is conected to.
+      * @param sck The pin the PDM clock is connected to.
       * @param dma The DMA controller to use for data transfer.
       * @param sampleRate the rate at which samples are generated in the output buffer (in Hz)
       * @param id The id to use for the message bus when transmitting events.

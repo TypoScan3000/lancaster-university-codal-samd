@@ -129,7 +129,7 @@ class DmaControllerInstance
 
     /**
      * Provides the SAMD21 specific DMA descriptor for the given channel number
-     * @return a valid DMA decriptor, matching a previously allocated channel.
+     * @return a valid DMA descriptor, matching a previously allocated channel.
      */
     DmacDescriptor& getDescriptor(int channel);
 
@@ -147,13 +147,13 @@ class DmaFactory
     static DmaInstance* apps[DMA_DESCRIPTOR_COUNT];
 
     /**
-     * Disables all confgures DMA activity.
+     * Disables all configured DMA activity.
      * Typically required before configuring DMA descriptors and DMA channels.
      */
     static void disable();
 
     /**
-     * Enables all confgures DMA activity
+     * Enables all configured DMA activity
      */
     static void enable();
 
@@ -163,7 +163,7 @@ class DmaFactory
 
     /**
      * Provides the SAMD21 specific DMA descriptor for the given channel number
-     * @return a valid DMA decriptor, matching a previously allocated channel.
+     * @return a valid DMA descriptor, matching a previously allocated channel.
      */
     static DmacDescriptor& getDescriptor(int channel);
 

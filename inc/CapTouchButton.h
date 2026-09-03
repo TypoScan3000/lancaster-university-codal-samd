@@ -41,7 +41,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 // Constants associated with TouchButton
-#define CAP_TOUCH_BUTTON_CALIBRATION_PERIOD                     10          // Number of samples taken during calibraiton phase.
+#define CAP_TOUCH_BUTTON_CALIBRATION_PERIOD                     10          // Number of samples taken during calibration phase.
 #define CAP_TOUCH_BUTTON_CALIBRATION_LINEAR_OFFSET              100           // Constant value added to sensed baseline to determine threshold.
 #define CAP_TOUCH_BUTTON_CALIBRATION_PERCENTAGE_OFFSET          30           // Proportion (percentage) of baseline reading added to sensed baseline to determine threshold.
 
@@ -63,7 +63,7 @@ class CapTouchButton : public Button
 
     int             threshold;              // The calibration threshold of this button
     int             reading;                // The last sample taken of this button.
-    bool            active;                 // true if this button is currnelty being sensed, false otherwise.
+    bool            active;                 // true if this button is currently being sensed, false otherwise.
 
     struct adafruit_ptc_config config;
 
@@ -100,7 +100,7 @@ class CapTouchButton : public Button
     int getValue();
 
     /**
-     * Determines if this button is instantenously active (i.e. pressed).
+     * Determines if this button is instantaneously active (i.e. pressed).
      * Internal method, use before debouncing.
      */
     int buttonActive();

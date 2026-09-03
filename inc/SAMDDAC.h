@@ -68,7 +68,7 @@ public:
     /**
       * Constructor for an instance of a DAC,
       *
-      * @param pin The pin this DAC shoudl output to.
+      * @param pin The pin this DAC should output to.
       * @param id The id to use for the message bus when transmitting events.
       */
     SAMDDAC(ZPin &pin, DataSource &source, int sampleRate = SAMDDAC_DEFAULT_FREQUENCY, uint16_t id = DEVICE_ID_SYSTEM_DAC, uint32_t refsel = SAMDDAC_USE_VREF_DEFAULT);
